@@ -383,6 +383,11 @@ h1 span {
   outline-color: var(--sun);
 }
 
+.links span {
+  font-family: var(--display);
+  font-size: 0.95rem;
+}
+
 .links strong {
   font-family: var(--display);
   font-size: clamp(1rem, 2.6vw, 1.6rem);
