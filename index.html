@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Муратов Динислам | сайт-визитка</title>
+  <meta name="description" content="Сайт-визитка студента колледжа Муратова Динислама: о себе, навыки и контакты.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="top">
+    <a class="logo" href="#home" aria-label="Муратов Динислам, на главную">М.Д.</a>
+    <nav class="menu" aria-label="Разделы сайта">
+      <a href="#home">главная</a>
+      <a href="#about">о себе</a>
+      <a href="#skills">навыки</a>
+      <a href="#contacts">контакты</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+
+        <div class="hero-text">
+          <h1 id="hero-title">
+            <span>Муратов</span>
+            <span>Динислам</span>
+          </h1>
+          <p class="role type" data-speed="40">Студент колледжа. Делаю сайты и ботов, учусь на разработчика.</p>
+          <a class="button" href="#contacts">Написать мне</a>
+        </div>
+
+        <aside class="pass" aria-label="Карточка студента">
+          <div class="pass-top">
+            <svg role="img" aria-labelledby="avatar-title" viewBox="0 0 120 120">
+              <title id="avatar-title">Аватар с инициалами М. Д.</title>
+              <circle cx="60" cy="60" r="57" fill="#ffd23f" stroke="#0d2b2a" stroke-width="4"/>
+              <text x="60" y="63" text-anchor="middle" dominant-baseline="central"
+                    font-family="Unbounded, Arial, sans-serif" font-size="40" font-weight="800"
+                    fill="#0d2b2a">МД</text>
+            </svg>
+            <p>карточка студента</p>
+          </div>
+          <dl>
+            <dt>статус</dt>
+            <dd>студент колледжа 4 курс</dd>
+            <dt>учу</dt>
+            <dd>десктоп на C#, React и базы данных MSSQL</dd>
+            <dt>делаю</dt>
+            <dd>приложения для Windows, сайты и ботов</dd>
+          </dl>
+          <div class="barcode" aria-hidden="true"></div>
+        </aside>
+
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 id="about-title">О себе</h2>
+        <p class="about-text">
+          Меня зовут Динислам, я студент колледжа и учусь на разработчика. Больше всего люблю
+          момент, когда программа, над которой долго бился, наконец запускается и делает то,
+          что задумано. Идеи для проектов придумываю сам: это боты на Python, небольшие сайты
+          и учебные приложения. Читаю документацию и чужой код, чтобы понимать, как всё устроено
+          внутри, и стараюсь, чтобы результатом было приятно пользоваться. Сейчас хочу попасть
+          туда, где можно расти на живых задачах рядом с сильными разработчиками.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Навыки</h2>
+        <ul class="skills">
+          <li class="lvl-3">
+            <strong>HTML5</strong>
+            <span>семантическая вёрстка, формы</span>
+            <div class="level"><em>уверенно</em><i class="meter" aria-hidden="true"><b></b><b></b><b></b></i></div>
+          </li>
+          <li class="lvl-3">
+            <strong>CSS3</strong>
+            <span>flexbox, grid, адаптивность</span>
+            <div class="level"><em>уверенно</em><i class="meter" aria-hidden="true"><b></b><b></b><b></b></i></div>
+          </li>
+          <li class="lvl-2">
+            <strong>JavaScript</strong>
+            <span>DOM, события, основы языка</span>
+            <div class="level"><em>в процессе</em><i class="meter" aria-hidden="true"><b></b><b></b><b></b></i></div>
+          </li>
+          <li class="lvl-3">
+            <strong>Python</strong>
+            <span>скрипты и боты</span>
+            <div class="level"><em>уверенно</em><i class="meter" aria-hidden="true"><b></b><b></b><b></b></i></div>
+          </li>
+          <li class="lvl-2">
+            <strong>Git и GitHub</strong>
+            <span>репозитории, коммиты, Pages</span>
+            <div class="level"><em>в процессе</em><i class="meter" aria-hidden="true"><b></b><b></b><b></b></i></div>
+          </li>
+          <li class="lvl-1">
+            <strong>C#</strong>
+            <div class="level"><em>учу</em><i class="meter" aria-hidden="true"><b></b><b></b><b></b></i></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap">
+        <h2 id="contacts-title">Контакты</h2>
+        <ul class="links">
+          <li>
+            <a href="mailto:dinislamuratov@yandex.ru">
+              <span>email</span>
+              <strong>dinislamuratov@yandex.ru</strong>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/infload" target="_blank" rel="noopener">
+              <span>github</span>
+              <strong>github.com/infload</strong>
+            </a>
+          </li>
+          <li>
+            <a href="https://t.me/infload" target="_blank" rel="noopener">
+              <span>telegram</span>
+              <strong>t.me/infload</strong>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Муратов Динислам</p>
+  </footer>
+
+</body>
+</html>
